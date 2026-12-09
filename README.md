@@ -38,5 +38,5 @@ python main.py
 
 ## Contributors
 
-- Yazdan Ahmadi - Project Developer
+- Yazdan Ahmadi - Project Developer.
 
